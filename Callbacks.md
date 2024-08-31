@@ -14,6 +14,12 @@ Called after an icon has been created when starting the stage transition. This i
 - `isaacIcon`: A table containing all the IsaacIcon variables, excluding `IconPosition` and `ShadowPosition`.
 - `shadowSprite`: Sprite of the shadow that's rendered under every icon.
 
+### UniqueProgressBarIcon.Callbacks.PRE_ICONS_INIT - function(table, `modRef`)
+
+Called before icons are created for the nightmare render scene.
+
+- `modRef`: `The ModReference this callback was added to, which is standard for all callbacks.
+
 ### UniqueProgressBarIcon.Callbacks.POST_ICONS_INIT - function(table, `modRef`, `IsaacIcon[]` icons, `Sprite` shadowSprite)
 
 Called immediately after all icons have been created and before the rendering process.
